@@ -1,22 +1,23 @@
 #!/usr/bin/env python3
 """Write the umbrella's excuse to entry.txt.
 
-The bounty asks for one funny line: the excuse an umbrella gives for
-vanishing in the rain. The line below is one sentence, 77 characters,
-spoken by the umbrella itself: the denial lands first, then the gust
-of wind hires it as a parachute, and the payoff is that nobody brought
-it back. Standard library only.
+The bounty asks for one funny line, at most 280 characters: the excuse
+an umbrella gives for vanishing in the rain, in its own voice. The line
+below is one sentence, 128 characters. It opens with the denial, gives
+the concrete damage only an umbrella can suffer -- flipped inside out
+by the wind, two snapped ribs -- and lands on the shameful new life
+that shape forces on it: a satellite dish. Standard library only.
 """
 
 import sys
 from pathlib import Path
 
 ENTRY = (
-    "I didn't run off; a gust hired me as a parachute "
-    "and forgot to bring me back."
+    "I didn't abandon you in the rain; the wind flipped me inside out, "
+    "snapped two ribs, and I now live in shame as a satellite dish."
 )
 
-MAX_CHARACTERS = 120
+MAX_CHARACTERS = 280
 
 
 def validate_entry(entry: str) -> None:
